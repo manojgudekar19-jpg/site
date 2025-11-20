@@ -1,0 +1,19 @@
+<div class="login-container">
+    <form class="login-form" (ngSubmit)="onSubmit()" #f="ngForm">
+        <p class="heading">Login</p>
+
+        <label for="userId">USER ID</label>
+        <input type="text" id="userId" ngModel name="userId" required placeholder="Enter your ID" />
+
+        <label for="password">Password</label>
+
+        <div class="password-wrapper">
+            <input [type]="showPassword ? 'text' : 'password'" id="password" ngModel name="password" required
+                placeholder="Enter your password" />
+            <span> <img [src]="showPassword ? 'assets/eye.svg': 'assets/eye-off.svg'" class="eye-icon"
+                    (click)="togglePassword()" [title]="showPassword ? 'Hide Password' : 'Show Password'" />
+            </span>
+        </div>
+        <button type="submit" [disabled]="f.invalid && f.touched" class="btn">Login</button>
+    </form>
+</div>

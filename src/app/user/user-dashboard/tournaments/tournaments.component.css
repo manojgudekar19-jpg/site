@@ -1,0 +1,14 @@
+.tournament-block{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tournament-block-text{
+    background-color: var(--col-grey);
+    padding: 20px 80px;
+    font-size: 25px;
+}

@@ -1,0 +1,34 @@
+.match-box{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid var(--col-white); */
+    background-color: var(--col-white);
+    cursor: pointer;
+}
+.match-box:not(:last-child){
+    margin-bottom: 10px;
+}
+
+.bat-ball-icon{
+    border-right: 1px solid var(--bg-col);
+    padding: 15px;
+}
+
+.bat-ball-icon path{
+    fill: rgb(255, 255, 255);
+}
+
+.match-details{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 15px;
+}
+
+.date-time{
+    background-color: var(--bg-col);
+    padding: 15px;
+    color: var(--col-white);
+    font-size: 16px;
+    font-weight: 300;
+}

@@ -1,0 +1,199 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+
+.heading-primary{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--bg-col);
+    color: var(--col-white);
+}
+
+.navigation-link{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+}
+.nav-link:not(:last-child){
+    margin-right: 20px;
+}
+
+
+.navigation-link div {
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+}
+
+.my-icon path {
+  fill: var(--col-white); 
+}
+.my-icon {
+    margin-right: 10px;
+}
+
+.navigation-link-text{
+    font-size: 20px;
+    color: var(--col-white);
+}
+.navigation-link a.active{
+    background: var(--col-white);
+    height: 100%;
+    padding: 5px;
+}
+.navigation-link a.active .navigation-link-text{
+    color: var(--bg-col);
+}
+/* .navigation-link a.active .my-icon{
+    background: var(--col-white);
+} */
+.navigation-link a.active .my-icon path{
+    fill: var(--bg-col); 
+}
+
+
+/* button for left side bar */
+.mobile, .desktop {
+  display: none;
+}
+
+/* Show mobile for small screens */
+@media (max-width: 2000px) {
+  .mobile {
+    display: flex;
+  }
+}
+
+/* Show desktop for large screens */
+@media (min-width: 2001px) {
+  .desktop {
+    display: flex;
+  }
+}
+
+.btn-leftside-bar{
+    background-color: var(--bg-col);
+    border: none;
+}
+
+.btn-leftside-bar svg path{
+    fill: var(--col-white);
+}
+
+
+/* Button styling */
+.menu-btn {
+  padding: 10px 15px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 4px;
+}
+
+/* Sidebar default (hidden) */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -300px;     /* Hidden to the left */
+  width: 300px;
+  height: 100%;
+  background: var(--bg-col);
+  color: var(--col-white);
+  padding: 20px 20px 20px 0;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+  transition: left 0.3s ease-in-out;
+  z-index: 20; 
+}
+
+/* Sidebar visible when open */
+.sidebar.open {
+  left: 0;
+}
+
+.btn-box-close{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5); /* dim background */
+  z-index: 15; /* Behind sidebar but above page */
+}
+
+.btn-close{
+  height: 30px;
+    width: 30px;
+    background-color: var(--bg-col);
+    border: none;
+}
+
+.btn-close-svg path{
+  fill: var(--col-white);
+}
+
+.side-navigation-list{
+  list-style: none;
+  font-size: 20px;
+}
+
+.side-navigation-list-item{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.side-navigation-list-item .bg-col{
+  background-color: var(--col-white);
+}
+
+
+.side-navigation-list-item a{
+  color: var(--col-white);
+  letter-spacing: 1.2px;
+  text-decoration: none;
+  
+}
+.icon-right-arrow path{
+  fill: var(--col-white);
+}
+
+
+.side-navigation-list-item.active {
+  z-index: -1;
+  background: var(--col-white);     
+  color: var(--bg-col);
+}
+
+.side-navigation-list-item.active svg path{
+  fill: var(--bg-col);
+
+}
+
+
+

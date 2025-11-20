@@ -1,0 +1,71 @@
+.lang-btn-container{
+    width: 200px;
+    float: right;
+    margin-right: 30px;
+    display: inline-flex;
+    font-size: 16px;
+    margin-top: 20px;
+   
+}
+.lang-btn-container #hindi{
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.lang-btn-container #english{
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+#hindi{
+    width: 100px;
+    height: 50px;
+    color: #fff;
+    text-align: center;
+    line-height: 3;
+    cursor: pointer;
+    
+}
+#english{
+    width: 100px;
+    height: 50px;
+    color: #fff;
+    text-align: center;
+    line-height: 3;
+    cursor: pointer;
+}
+
+.rules-main-container{
+    width: 100%;
+    padding-bottom: 20px;
+    margin-bottom: 20px !important;
+    font-size: 15px;
+    margin-top: 5%;
+}
+.hindi-note-text{
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+    list-style-type: none;
+}
+.hindi-rules-list{
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.english-note-text{
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+    list-style: none;
+}
+.english-rules-list{
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.main_menu_btn{
+    text-align: center;
+    margin: 0px auto !important;
+}

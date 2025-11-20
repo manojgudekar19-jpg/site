@@ -1,1 +1,31 @@
 /* You can add global styles to this file, and also import other style files */
+/* Base reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body,html {
+  font-family: sans-serif;
+  background-color: rgb(233, 233, 233);
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* padding: 0 1rem; */
+}
+
+
+:root{
+  --bg-col:#3A61A2;
+  --col-white:#fff;
+
+  /* tournaments background-color */
+  --col-grey:#80808066;
+}
+
+@media (max-width: 768px) {
+  body{
+    background-color: var(--bg-col);
+  }
+}
